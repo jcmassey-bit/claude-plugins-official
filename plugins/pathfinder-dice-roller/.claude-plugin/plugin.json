@@ -1,0 +1,8 @@
+{
+  "name": "pathfinder-dice-roller",
+  "description": "Dice roller for Pathfinder 2E with degree of success calculations",
+  "author": {
+    "name": "Anthropic",
+    "email": "support@anthropic.com"
+  }
+}

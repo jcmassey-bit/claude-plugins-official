@@ -1038,6 +1038,18 @@
         "sha": "eeef353eead2e3dc5f33f64dbaae54e1309e0d45"
       },
       "homepage": "https://github.com/intercom/claude-plugin-external"
+    },
+    {
+      "name": "pathfinder-dice-roller",
+      "description": "Dice roller for Pathfinder 2E with degree of success calculations (Critical Success/Success/Failure/Critical Failure), natural 20/1 adjustments, and support for all standard dice notation",
+      "version": "1.0.0",
+      "author": {
+        "name": "Anthropic",
+        "email": "support@anthropic.com"
+      },
+      "source": "./plugins/pathfinder-dice-roller",
+      "category": "utility",
+      "strict": false
     }
   ]
 }
